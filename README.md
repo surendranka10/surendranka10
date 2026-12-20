@@ -38,13 +38,7 @@ This is private client work, so the code and client names aren't public. I'm hap
 
 **Result:** powers 100+ enterprise client stores, backed by 860+ Jest test files. Built to performance budgets of sub-200 ms API responses and sub-1.5 s page loads.
 
-```mermaid
-flowchart LR
-  A["Storefront<br/>Next.js 16, React 19"] --> B["Commerce backend<br/>Medusa v2"]
-  B --> C["Business-rules service<br/>41 modules, 180+ APIs"]
-  C --> D[("PostgreSQL")]
-  C --> E[("Redis<br/>cache, events, workflows")]
-```
+**Architecture:** Next.js 16 / React 19 storefront → Medusa v2 commerce backend → business-rules service on PostgreSQL and Redis
 
 `Next.js` `React` `Medusa v2` `Node.js` `TypeScript` `PostgreSQL` `Redis` `AWS` `GitHub Actions`
 
